@@ -363,6 +363,79 @@
     .badge-gold { color: var(--gold); border: 1px solid rgba(184, 151, 74, 0.45); }
     .badge-gray { color: #aaa; border: 1px solid rgba(170, 170, 170, 0.4); }
 
+    .event-row {
+      display: flex;
+      align-items: center;
+      gap: 1.4rem;
+      padding: 1rem 0;
+    }
+
+    .event-cal {
+      flex: none;
+      width: 58px;
+      height: 58px;
+      border: 1.6px solid var(--gold);
+      border-radius: 8px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      transform: rotate(-2deg);
+      position: relative;
+    }
+
+    .event-cal::before {
+      content: "";
+      position: absolute;
+      top: -5px;
+      left: 10px;
+      width: 4px;
+      height: 10px;
+      border-left: 1.6px solid var(--gold);
+      border-right: 1.6px solid var(--gold);
+    }
+
+    .event-cal::after {
+      content: "";
+      position: absolute;
+      top: -5px;
+      right: 10px;
+      width: 4px;
+      height: 10px;
+      border-left: 1.6px solid var(--gold);
+      border-right: 1.6px solid var(--gold);
+    }
+
+    .event-cal-month {
+      font-family: 'Inter', sans-serif;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      color: var(--gold);
+      text-transform: uppercase;
+    }
+
+    .event-cal-day {
+      font-family: 'Caveat', cursive;
+      font-size: 26px;
+      font-weight: 600;
+      color: var(--charcoal);
+      line-height: 1;
+    }
+
+    .event-info {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .event-name {
+      font-family: 'Caveat', cursive;
+      font-size: 20px;
+      font-weight: 600;
+      color: var(--charcoal);
+    }
+
     /* ── Tab 4: In Season ── */
     .season-intro {
       font-family: 'Caveat', cursive;
@@ -652,7 +725,7 @@
         </svg>
       </div>
       <ul class="bullet-list">
-        <li>New Role Incoming — June 2026</li>
+        <li>Finance &amp; Strategy, Global Partnerships @ Stripe</li>
         <li>Factor Fellow @ Primary Venture Partners / MLT</li>
         <li>Active Learner of: AI Products, GTM Strategy, F&amp;B Concepts, Hip Hop Dance</li>
         <li>Board Game &amp; Puzzle Solving Enthusiast: Catan, Avalon, Dixit, Escape Rooms</li>
@@ -775,6 +848,40 @@
       <div class="divider"></div>
 
       <div class="label-row">
+        <span class="section-label">Upcoming</span>
+      </div>
+      <div class="event-row">
+        <div class="event-cal">
+          <span class="event-cal-month">Aug</span>
+          <span class="event-cal-day">23</span>
+        </div>
+        <div class="event-info">
+          <svg class="doodle" width="26" height="30" viewBox="0 0 26 30" fill="none"
+               stroke="#B8974A" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"
+               opacity="0.7">
+            <!-- head -->
+            <circle cx="13" cy="4" r="2.6"/>
+            <!-- torso, leaning -->
+            <path d="M13,7 L11,16"/>
+            <!-- raised arm -->
+            <path d="M11,9 L5,4"/>
+            <!-- other arm, on hip -->
+            <path d="M12,11 L17,14"/>
+            <!-- kicking leg -->
+            <path d="M11,16 L17,20"/>
+            <!-- planted leg -->
+            <path d="M11,16 L7,26"/>
+            <!-- motion lines -->
+            <path d="M2,8 Q1,6 2.5,4" stroke-width="1.1" opacity="0.6"/>
+            <path d="M20,22 Q22,21 23,19" stroke-width="1.1" opacity="0.6"/>
+          </svg>
+          <span class="event-name">Hip Hop Dance Performance</span>
+        </div>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="label-row">
         <span class="section-label">From the Kitchen</span>
       </div>
       <div class="project-grid">
@@ -813,19 +920,15 @@
       <div>
         <div class="season-row">
           <span class="season-cat">Reading</span>
-          <span class="season-val">Something in the stack — updated monthly</span>
-        </div>
-        <div class="season-row">
-          <span class="season-cat">Watching</span>
-          <span class="season-val">Culinary Class Wars (Netflix) · Brooklyn 99 (again)</span>
+          <span class="season-val">&lt;Continuous Discovery Habits&gt; · &lt;Range&gt;</span>
         </div>
         <div class="season-row">
           <span class="season-cat">Building with</span>
-          <span class="season-val">Claude Code, Cursor, a lot of patience</span>
+          <span class="season-val">Claude Code, Lovable, a lot of patience</span>
         </div>
         <div class="season-row">
           <span class="season-cat">Thinking about</span>
-          <span class="season-val">How AI changes the job of a finance professional</span>
+          <span class="season-val">Starting a podcast</span>
         </div>
         <div class="season-row">
           <span class="season-cat">Inspired by</span>
@@ -833,7 +936,7 @@
         </div>
         <div class="season-row">
           <span class="season-cat">Looking For</span>
-          <span class="season-val">The best coffee in NYC · Hawaii Big Island recommendations · New podcast ideas</span>
+          <span class="season-val">The best coffee in NYC · New podcast ideas · New friends to brainstorm with</span>
         </div>
       </div>
 
